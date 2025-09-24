@@ -1,36 +1,173 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PureJeevan E-commerce Website
+
+A modern, responsive e-commerce website built with Next.js 15, React 19, TypeScript, and Tailwind CSS.
+
+## Features
+
+- 🛍️ **Product Catalog**: Browse products with filtering and sorting
+- 🛒 **Shopping Cart**: Add/remove items with quantity management
+- 📱 **Responsive Design**: Mobile-first approach with Tailwind CSS
+- 🎨 **Modern UI**: Clean, professional design with smooth animations
+- 🔍 **Search & Filter**: Advanced product filtering and search capabilities
+- ⚡ **Performance**: Built with Next.js 15 for optimal performance
+- 🛡️ **Type Safety**: Full TypeScript support for better development experience
+
+## Tech Stack
+
+- **Framework**: Next.js 15 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **State Management**: React Context API
+- **Images**: Next.js Image Optimization
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 18+ 
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd purejeevan
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/                    # Next.js App Router pages
+│   ├── cart/              # Shopping cart page
+│   ├── products/           # Products listing page
+│   ├── layout.tsx         # Root layout
+│   └── page.tsx           # Homepage
+├── components/             # Reusable React components
+│   ├── Header.tsx         # Site header with navigation
+│   ├── Footer.tsx         # Site footer
+│   └── ProductCard.tsx    # Product display component
+├── contexts/              # React Context providers
+│   └── CartContext.tsx   # Shopping cart state management
+├── data/                  # Sample data and mock data
+│   └── products.ts        # Product and category data
+├── types/                 # TypeScript type definitions
+│   └── index.ts          # Product, Cart, User interfaces
+└── utils/                 # Utility functions
+    └── images.ts         # Image placeholder utilities
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Key Components
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Header
+- Responsive navigation with mobile menu
+- Shopping cart icon with item count
+- Search functionality
+- User account links
 
-## Deploy on Vercel
+### ProductCard
+- Product image with hover effects
+- Rating display with stars
+- Price with discount indicators
+- Add to cart functionality
+- Wishlist button
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Cart Management
+- Add/remove items
+- Quantity adjustment
+- Price calculations
+- Persistent state across pages
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Features Overview
+
+### Homepage
+- Hero section with call-to-action
+- Featured products showcase
+- Best sellers section
+- Newsletter signup
+- Trust indicators (shipping, security, etc.)
+
+### Products Page
+- Grid/list view toggle
+- Advanced filtering (category, price, brand, rating)
+- Sorting options
+- Responsive product grid
+- Search functionality
+
+### Shopping Cart
+- Item management (add, remove, update quantity)
+- Price calculations with tax and shipping
+- Promo code support
+- Secure checkout flow
+
+## Customization
+
+### Adding New Products
+Edit `src/data/products.ts` to add new products:
+
+```typescript
+{
+  id: 'unique-id',
+  name: 'Product Name',
+  description: 'Product description',
+  price: 99.99,
+  image: 'image-url',
+  category: 'Category',
+  brand: 'Brand Name',
+  rating: 4.5,
+  reviewCount: 100,
+  inStock: true,
+  stockCount: 50,
+  // ... other properties
+}
+```
+
+### Styling
+The project uses Tailwind CSS for styling. Customize the design by:
+- Modifying Tailwind classes in components
+- Adding custom CSS in `src/app/globals.css`
+- Extending the Tailwind config in `tailwind.config.js`
+
+## Deployment
+
+### Vercel (Recommended)
+1. Push your code to GitHub
+2. Connect your repository to Vercel
+3. Deploy with zero configuration
+
+### Other Platforms
+The project can be deployed to any platform that supports Next.js:
+- Netlify
+- AWS Amplify
+- Railway
+- DigitalOcean App Platform
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## License
+
+This project is licensed under the MIT License.
+
+## Support
+
+For support or questions, please contact the development team or create an issue in the repository.
